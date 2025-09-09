@@ -1,12 +1,55 @@
-# React + Vite
+Google Keep Clone App (Keeper-App)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple note-taking app built with React and Vite, inspired by Google Keep.  
+You can create, view, and delete notes right in your browser.
 
-Currently, two official plugins are available:
+--
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Live Demo:
+[View it on GitHub Pages](https://udobog.github.io/Google-Keep-Clone/)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Features:
+
+- Add notes with a title and content
+- Delete notes
+- Responsive and fast (thanks to Vite + React)
+- Styled with CSS / MUI
+
+---
+
+Built With:
+
+- [React](https://react.dev/)
+- [Vite](https://vitejs.dev/)
+- [MUI](https://mui.com/)
+- [gh-pages](https://www.npmjs.com/package/gh-pages) for deployment
+
+---
+
+Installation:
+
+1. Clone the repo:
+
+   ```bash
+   git clone https://github.com/UDOBOG/Google-Keep-Clone.git
+   cd Google-Keep-Clone
+
+   ```
+
+2. Install dependencies:
+
+npm install
+
+3. Start development server:
+
+npm run dev
+
+4. Build for production:
+
+npm run build
+
+5. Deploy to GitHub Pages:
+
+npm run deploy
